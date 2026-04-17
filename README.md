@@ -12,8 +12,8 @@ This repository contains the code for the paper
 Clone the repository and set up your environment:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/RemainingLifespanPrediction.git
-cd RemainingLifespanPrediction
+git clone https://github.com/YOUR-USERNAME/RLPredictionWithUncertainty.git
+cd RLPredictionWithUncertainty
 
 python -m venv venv
 source venv/bin/activate
